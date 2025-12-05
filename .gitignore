@@ -1,0 +1,236 @@
+# ==================== MindPilot ROS2 项目 .gitignore ====================
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==================== ROS2 ====================
+# 编译产物
+build/
+install/
+log/
+devel/
+
+# colcon 相关
+.colcon_build_*
+colcon_cd
+
+# ==================== IDE ====================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.cproject
+.settings/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ==================== 操作系统 ====================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# ==================== 敏感文件 ====================
+# API Keys 和环境变量文件
+.env
+.env.local
+.env.*.local
+*.env
+secrets.yaml
+secrets.yml
+secrets.json
+api_keys.txt
+api_keys.yaml
+.secrets/
+
+# 配置文件中可能包含敏感信息
+config.local.py
+config.local.yaml
+*_local.py
+*_local.yaml
+
+# API 文档（可能包含 API Key 示例）
+0docs/api.md
+mindapi.md
+
+# 旧版代码（包含硬编码 API Key）
+mindold/
+
+# ==================== 大文件 ====================
+# 模型文件
+*.onnx
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.caffemodel
+*.prototxt
+*.weights
+*.model
+*.bin
+*.pkl
+*.pickle
+
+# 地图文件（大型）
+*.pgm
+*.yaml.bak
+maps/*.pgm
+
+# 数据集
+*.bag
+*.db3
+*.mcap
+*.csv
+*.json.bak
+
+# 视频和图像
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+
+# 音频（大文件）
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# 压缩包
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+
+# ==================== 第三方 SDK（可选排除） ====================
+# foxglove-sdk/ 是第三方库，按需排除
+# foxglove-sdk/
+
+# ==================== 日志文件 ====================
+*.log
+logs/
+*.log.*
+
+# ==================== 临时文件 ====================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==================== 文档构建 ====================
+docs/_build/
+site/
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints
+*.ipynb
+
+# ==================== 其他 ====================
+# Rust (foxglove-sdk)
+target/
+Cargo.lock
+
+# Node.js (foxglove-sdk)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 核心转储
+core
+core.*
